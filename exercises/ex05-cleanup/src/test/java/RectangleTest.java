@@ -12,8 +12,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 class RectangleTest {
 
     @Test
-    void areaMultipliesWidthByHeight() {
-        assertEquals(12.0, new Rectangle(3.0, 4.0).area());
+    void areaMultipliesWidthByHeight() {assertEquals(12.0, new Rectangle(3.0, 4.0).area());
     }
 
     @Test
