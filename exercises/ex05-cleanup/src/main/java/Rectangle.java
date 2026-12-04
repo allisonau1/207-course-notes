@@ -18,6 +18,7 @@ public class Rectangle {
 
     /**
      * Calculate the area of the rectangle.
+     *
      * @return the area of the rectangle.
      */
     public double area() {
@@ -27,13 +28,13 @@ public class Rectangle {
     /**
      *
      * scales the rectangle
+     *
      * @param factor any double
      */
     public void scale(double factor) {
         width = width * factor;
         height = height * factor;
     }
-
 
     /**
      *
